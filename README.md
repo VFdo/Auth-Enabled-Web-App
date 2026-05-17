@@ -54,6 +54,17 @@
 - Admin users can view the dashboard and manage user approval status.
 - Once approved the non-admin users will also be able to view the dashboard.
 
+Login Page:<img width="1440" height="813" alt="Login Page" src="https://github.com/user-attachments/assets/f89cfbb7-2bee-4c3e-9d02-8414a8e332d3" />
+User Pending Admin Approval (SSO Login): <img width="1440" height="813" alt="Awaiting Admin Approval" src="https://github.com/user-attachments/assets/491c63f5-3a13-4338-9cff-18c8816623d5" />
+Dashboard Admin: <img width="1440" height="814" alt="Admin Dashboard" src="https://github.com/user-attachments/assets/b891709a-8f98-4986-bd7e-3435caba6d6d" />
+Admin User Management: <img width="1440" height="813" alt="User Management" src="https://github.com/user-attachments/assets/4fd59012-fa50-4e3d-9cdd-d5abed00e52f" />
+Admin User Approval: <img width="1440" height="813" alt="User Approval" src="https://github.com/user-attachments/assets/19e59e8a-bdc3-4381-8220-57b0577c480b" />
+SSO Sign In After Approval: <img width="1440" height="815" alt="SSO Sign In After Approval" src="https://github.com/user-attachments/assets/83f6f9e2-8cad-4f21-afbd-d4099b07768a" />
+
+
+
+
+
 ## Future Work
 - Admins can alter user role and allow username + password sign in for other users.
 - Session management
